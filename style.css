@@ -1,0 +1,51 @@
+body{
+    margin: 3%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+#container{
+    font-size: 1.5rem;
+    background-color: #d3d3d3;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    border-radius: 20px;
+}
+#container2{
+    display: inline-block;
+    border-radius: 20px;
+    background-color: #d3d3d3;
+    margin-top: 30px;
+}
+label{
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+button{
+    background-color: #e72626e3;
+    color: rgb(236, 217, 217);
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.2em;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+button:hover{
+    background-color: #ce2525;
+    color: #ffffff;
+}
+#diceResult{
+    margin-top: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+#diceImages img{
+    margin: 20px;
+    width: 150px;
+    height: auto;
+    border-radius: 20px;
+
+}
+
